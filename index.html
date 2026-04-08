@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Heights Estate | Premium Real Estate Investment</title>
+    <meta name="description" content="Invest in premium residential and commercial plots in prime locations. Royal Heights Estate offers luxury living with world-class amenities.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-crown"></i>
+                <span>ROYAL HEIGHTS</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text">Loading Premium Experience...</p>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <i class="fas fa-crown"></i>
+                <span>ROYAL HEIGHTS</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#blocks" class="nav-link">Blocks</a></li>
+                <li><a href="#payment" class="nav-link">Payment Plan</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <a href="#contact" class="nav-cta">Get Quote</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920">
+                <source src="https://player.vimeo.com/external/370331493.sd.mp4?s=e90dcaba73c19e0e36f03406b47bbd6992dd6c1c&profile_id=139&oauth2_token_id=57447761" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div id="particles-js"></div>
+        
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down" data-aos-delay="100">
+                <i class="fas fa-star"></i>
+                <span>Premium Real Estate Investment</span>
+            </div>
+            
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                Invest in Your Dream<br>
+                <span class="highlight">Property Today</span>
+            </h1>
+            
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+                Premium Residential & Commercial Plots in Prime Location
+            </p>
+            
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Book Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>Contact Us</span>
+                    <i class="fas fa-phone"></i>
+                </a>
+            </div>
+            
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="15">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="2500">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Projects Done</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800" alt="Modern Luxury Building" loading="lazy">
+                        <div class="about-experience">
+                            <span class="exp-number">15+</span>
+                            <span class="exp-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-badge">About Us</span>
+                    <h2 class="section-title">Building Dreams,<br><span class="highlight">Creating Legacies</span></h2>
+                    <p class="about-text">
+                        Royal Heights Estate stands as a beacon of excellence in Pakistan's real estate landscape. With over 15 years of experience, we have transformed the way people invest in property, offering premium residential and commercial plots in the most sought-after locations.
+                    </p>
+                    <p class="about-text">
+                        Our commitment to quality, transparency, and customer satisfaction has made us the trusted choice for over 2,500 satisfied clients. We don't just sell plots; we help you build your future.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>100% Secure</h4>
+                                <p>Legal verification & documentation</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Prime Location</h4>
+                                <p>Strategic positioning for growth</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Premium Quality</h4>
+                                <p>World-class infrastructure</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Prime Location</span>
+                <h2 class="section-title">Strategically Located<br><span class="highlight">For Maximum Value</span></h2>
+            </div>
+            
+            <div class="location-grid">
+                <div class="location-content" data-aos="fade-right">
+                    <p class="location-description">
+                        Royal Heights Estate is strategically positioned at the intersection of progress and convenience. Located just minutes from major transportation hubs and essential amenities, our development offers unparalleled accessibility while maintaining the serenity of premium living.
+                    </p>
+                    
+                    <div class="landmarks">
+                        <div class="landmark-item">
+                            <div class="landmark-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <div class="landmark-info">
+                                <h4>International Airport</h4>
+                                <p>15 minutes drive</p>
+                            </div>
+                        </div>
+                        <div class="landmark-item">
+                            <div class="landmark-icon">
+                                <i class="fas fa-road"></i>
+                            </div>
+                            <div class="landmark-info">
+                                <h4>Motorway Access</h4>
+                                <p>10 minutes drive</p>
+                            </div>
+                        </div>
+                        <div class="landmark-item">
+                            <div class="landmark-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="landmark-info">
+                                <h4>City Center</h4>
+                                <p>20 minutes drive</p>
+                            </div>
+                        </div>
+                        <div class="landmark-item">
+                            <div class="landmark-icon">
+                                <i class="fas fa-shopping-bag"></i>
+                            </div>
+                            <div class="landmark-info">
+                                <h4>Shopping Malls</h4>
+                                <p>5 minutes drive</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-map" data-aos="fade-left">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3320.451682924979!2d73.0169443152035!3d33.6844221807173!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df9543c9ad9fc5%3A0xbdc37f7a2831a95!2sIslamabad%2C%20Pakistan!5e0!3m2!1sen!2s!4v1645000000000!5m2!1sen!2s"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 20px;"
+                            allowfullscreen="" 
+                            loading="lazy"
+                            title="Royal Heights Estate Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blocks Section -->
+    <section class="blocks" id="blocks">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Our Phases</span>
+                <h2 class="section-title">Premium Blocks &<br><span class="highlight">Phases</span></h2>
+            </div>
+            
+            <div class="blocks-grid">
+                <!-- Block A -->
+                <div class="block-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="block-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Block A - Executive Plots" loading="lazy">
+                        <div class="block-badge">New Launch</div>
+                    </div>
+                    <div class="block-content">
+                        <h3 class="block-title">Block A</h3>
+                        <p class="block-subtitle">Executive Residential Plots</p>
+                        <p class="block-description">
+                            Premium 5, 10, and 20 marla residential plots with modern infrastructure and exclusive community amenities.
+                        </p>
+                        <ul class="block-features">
+                            <li><i class="fas fa-check"></i> Wide carpeted roads</li>
+                            <li><i class="fas fa-check"></i> Underground utilities</li>
+                            <li><i class="fas fa-check"></i> 24/7 security</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+                
+                <!-- Block B -->
+                <div class="block-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="block-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Block B - Commercial Hub" loading="lazy">
+                        <div class="block-badge">Hot Selling</div>
+                    </div>
+                    <div class="block-content">
+                        <h3 class="block-title">Block B</h3>
+                        <p class="block-subtitle">Commercial Business District</p>
+                        <p class="block-description">
+                            Strategic commercial plots perfect for businesses, offices, and retail outlets with high foot traffic potential.
+                        </p>
+                        <ul class="block-features">
+                            <li><i class="fas fa-check"></i> Prime business location</li>
+                            <li><i class="fas fa-check"></i> Ample parking space</li>
+                            <li><i class="fas fa-check"></i> Modern facade requirements</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+                
+                <!-- Block C -->
+                <div class="block-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="block-image">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6b3?w=600" alt="Block C - Luxury Villas" loading="lazy">
+                        <div class="block-badge">Limited Plots</div>
+                    </div>
+                    <div class="block-content">
+                        <h3 class="block-title">Block C</h3>
+                        <p class="block-subtitle">Luxury Villa Community</p>
+                        <p class="block-description">
+                            Exclusive villa plots with premium specifications designed for luxurious living and elegant lifestyle.
+                        </p>
+                        <ul class="block-features">
+                            <li><i class="fas fa-check"></i> Gated community</li>
+                            <li><i class="fas fa-check"></i> Landscaped gardens</li>
+                            <li><i class="fas fa-check"></i> Clubhouse access</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+                
+                <!-- Block D -->
+                <div class="block-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="block-image">
+                        <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=600" alt="Block D - Farm Houses" loading="lazy">
+                        <div class="block-badge">Premium</div>
+                    </div>
+                    <div class="block-content">
+                        <h3 class="block-title">Block D</h3>
+                        <p class="block-subtitle">Farm House Plots</p>
+                        <p class="block-description">
+                            Spacious farm house plots surrounded by nature, perfect for weekend retreats and peaceful living.
+                        </p>
+                        <ul class="block-features">
+                            <li><i class="fas fa-check"></i> 2-4 kanal plots</li>
+                            <li><i class="fas fa-check"></i> Scenic surroundings</li>
+                            <li><i class="fas fa-check"></i> Farm-friendly policies</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Plan Section -->
+    <section class="payment" id="payment">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Investment Plans</span>
+                <h2 class="section-title">Affordable Payment<br><span class="highlight">Plans</span></h2>
+                <p class="section-subtitle">Flexible installment options designed for your convenience</p>
+            </div>
+            
+            <div class="payment-grid">
+                <!-- Residential Plan -->
+                <div class="payment-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="payment-header">
+                        <h3>Residential Plots</h3>
+                        <p>Block A - Executive</p>
+                    </div>
+                    <div class="payment-price">
+                        <span class="currency">PKR</span>
+                        <span class="amount">4.5M</span>
+                        <span class="unit">/ 5 Marla</span>
+                    </div>
+                    <div class="payment-plan">
+                        <div class="plan-row">
+                            <span>Booking Amount</span>
+                            <span class="price">450,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>Confirmation (10%)</span>
+                            <span class="price">450,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>12 Quarterly Installments</span>
+                            <span class="price">300,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>On Possession</span>
+                            <span class="price">1,200,000</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-block">Book Now</a>
+                </div>
+                
+                <!-- Commercial Plan -->
+                <div class="payment-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="payment-header">
+                        <h3>Commercial Plots</h3>
+                        <p>Block B - Business District</p>
+                    </div>
+                    <div class="payment-price">
+                        <span class="currency">PKR</span>
+                        <span class="amount">8.5M</span>
+                        <span class="unit">/ 4 Marla</span>
+                    </div>
+                    <div class="payment-plan">
+                        <div class="plan-row">
+                            <span>Booking Amount</span>
+                            <span class="price">850,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>Confirmation (15%)</span>
+                            <span class="price">1,275,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>8 Quarterly Installments</span>
+                            <span class="price">600,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>On Possession</span>
+                            <span class="price">2,125,000</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-block">Book Now</a>
+                </div>
+                
+                <!-- Villa Plan -->
+                <div class="payment-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="payment-header">
+                        <h3>Villa Plots</h3>
+                        <p>Block C - Luxury Community</p>
+                    </div>
+                    <div class="payment-price">
+                        <span class="currency">PKR</span>
+                        <span class="amount">12M</span>
+                        <span class="unit">/ 10 Marla</span>
+                    </div>
+                    <div class="payment-plan">
+                        <div class="plan-row">
+                            <span>Booking Amount</span>
+                            <span class="price">1,200,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>Confirmation (20%)</span>
+                            <span class="price">2,400,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>10 Quarterly Installments</span>
+                            <span class="price">700,000</span>
+                        </div>
+                        <div class="plan-row">
+                            <span>On Possession</span>
+                            <span class="price">2,700,000</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-block">Book Now</a>
+                </div>
+            </div>
+            
+            <div class="payment-note" data-aos="fade-up">
+                <i class="fas fa-info-circle"></i>
+                <p>All prices are excluding government taxes and development charges. Special discounts available for cash payments.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Visual Tour</span>
+                <h2 class="section-title">Project<br><span class="highlight">Gallery</span></h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200" alt="Luxury Villa Exterior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h4>Luxury Villa Exterior</h4>
+                            <p>Modern architectural design</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Interior Living Space" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h4>Living Spaces</h4>
+                            <p>Spacious interiors</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600" alt="Modern Kitchen" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h4>Modern Kitchen</h4>
+                            <p>Premium finishes</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600" alt="Bedroom Suite" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h4>Master Bedroom</h4>
+                            <p>Elegant comfort</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=600" alt="Garden View" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h4>Landscaped Gardens</h4>
+                            <p>Green living spaces</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item large" data-aos="fade-up" data-aos-delay="600">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200" alt="Aerial View" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h4>Aerial View</h4>
+                            <p>Complete development</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Client Reviews</span>
+                <h2 class="section-title">What Our Clients<br><span class="highlight">Say</span></h2>
+            </div>
+            
+            <div class="testimonials-slider" data-aos="fade-up">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Investing in Royal Heights was the best decision I made. The location is perfect, the development quality exceeds expectations, and the payment plan was very flexible. Highly recommended!"
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Ahmed Hassan" loading="lazy">
+                            <div class="author-info">
+                                <h4>Ahmed Hassan</h4>
+                                <p>Business Owner, Islamabad</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The team at Royal Heights made the entire process seamless. From documentation to possession, everything was handled professionally. My plot value has already appreciated significantly."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Fatima Khan" loading="lazy">
+                            <div class="author-info">
+                                <h4>Dr. Fatima Khan</h4>
+                                <p>Medical Professional, Lahore</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "I've invested in multiple real estate projects, but Royal Heights stands out for its transparency and timely delivery. The infrastructure is world-class and the community is wonderful."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Muhammad Ali" loading="lazy">
+                            <div class="author-info">
+                                <h4>Muhammad Ali</h4>
+                                <p>CEO, Tech Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "As an overseas Pakistani, I was initially hesitant about remote investment. The Royal Heights team provided excellent virtual tours and regular updates. My commercial plot is now generating rental income!"
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Imran Shah" loading="lazy">
+                            <div class="author-info">
+                                <h4>Imran Shah</h4>
+                                <p>IT Consultant, UK</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-nav">
+                    <button class="testimonial-prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="testimonial-next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 class="section-title">Ready to Invest?<br><span class="highlight">Contact Us</span></h2>
+                    <p class="contact-description">
+                        Take the first step towards owning your dream property. Our expert consultants are ready to guide you through every step of the investment process.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+923001234567">+92 300 123 4567</a>
+                                <a href="tel:+92511234567">+92 51 123 4567</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:info@royalheights.com">info@royalheights.com</a>
+                                <a href="mailto:sales@royalheights.com">sales@royalheights.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Office</h4>
+                                <p>Plot 12, Main Boulevard<br>Phase 1, Royal Heights Estate<br>Islamabad, Pakistan</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/923001234567" target="_blank">+92 300 123 4567</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>ROYAL HEIGHTS</span>
+                    </a>
+                    <p class="footer-description">
+                        Premium real estate development company committed to delivering exceptional living and investment opportunities in prime locations across Pakistan.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#blocks">Blocks & Phases</a></li>
+                        <li><a href="#payment">Payment Plans</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Our Projects</h4>
+                    <ul>
+                        <li><a href="#blocks">Block A - Residential</a></li>
+                        <li><a href="#blocks">Block B - Commercial</a></li>
+                        <li><a href="#blocks">Block C - Villas</a></li>
+                        <li><a href="#blocks">Block D - Farm Houses</a></li>
+                        <li><a href="#">Upcoming Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+923001234567">+92 300 123 4567</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@royalheights.com">info@royalheights.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Islamabad, Pakistan</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="footer-hours">
+                        <h5>Office Hours</h5>
+                        <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Royal Heights Estate. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for contacting us. Our team will get back to you within 24 hours.</p>
+            <button class="btn btn-primary modal-close">Close</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
